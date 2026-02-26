@@ -1,1 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="description" content="Search Flights" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
+    <meta property="og:title" content="Search Flight" />
+    <meta property="og:description" content="We search hundreds of travel sites at once to find the cheapest flights for you." />
+    <meta content="en_US" property="og:locale">
+    <meta content="product.item" property="og:type">
+
+    <meta content="Search Cheap Flights" name="twitter:title">
+    <meta content="We search hundreds of travel sites at once to find the cheapest flights for you." name="twitter:description">
+    <meta content="summary_large_image" name="twitter:card">
+    <title>Search Flights</title>
+
+    <script data-noptimize="1" data-cfasync="false" data-wpfc-render="false">
+      (function () {
+        var script = document.createElement("script");
+        script.async = 1;
+        script.type = "module";
+        script.src = "https://tpwidg.com/wl_web/main.js?wl_id=13458";
+        document.head.appendChild(script);
+        window.TPWL_CONFIGURATION = {
+          ...window.TPWL_CONFIGURATION,
+          resultsURL: "https://darian1311.github.io"
+        };
+      })();
+    </script>
+
+    <style>
+      body {margin: 0;padding: 0;box-sizing: border-box;color: var(--tpwl-main-text);background-color: var(--tpwl-search-result-background);font-family: var(--tpwl-font-family), sans-serif;}
+      body a {color: var(--tpwl-links);text-decoration: none;cursor: pointer;transition: 0.1s linear;}
+      body a:hover, body a:focus {text-decoration: underline;}
+      .tpwl-logo-header {position: relative;color: var(--tpwl-headline-text);font-weight: 600;background-color: var(--tpwl-search-form-background);padding: 32px 100px 16px;margin-bottom: -20px;z-index: 101;}
+      .tpwl-logo-header h1 {font-size: 48px;margin: 0;}
+      .tpwl-search-header {padding: 24px 100px;background-color: var(--tpwl-search-form-background);position: sticky;top: 0;z-index: 100;transition: all 0.3s linear;}
+      .tpwl-logo__wrapper {margin-bottom: 140px;font-size: 24px;display: flex;align-items: center;gap: 12px;}
+      .tpwl-search__wrapper {display: flex;align-items: center;justify-content: center;}
+      .tpwl__content {flex: 1 0 auto;max-width: 1240px;min-width: 976px;}
+      .tpwl-main {background-color: var(--tpwl-search-result-background);}
+      .tpwl-tickets__wrapper {display: flex;align-items: center;justify-content: center;padding: 0px 100px;}
+      .tpwl-widgets__wrapper {display: flex;align-items: center;justify-content: center;padding: 56px 100px;margin-bottom: 32px;}
+      .tpwl-widgets__wrapper h3 {text-align: center;font-size: 36px;margin: 0px;margin-bottom: 32px;}
+      .tpwl-widget-weedles {display: grid;grid-template-columns: 1fr 1fr 1fr;gap: 20px;}
+      .tpwl-widget-weedle {display: flex;justify-content: center;}
+      .tpwl-footer__wrapper {display: flex;align-items: center;justify-content: center;padding: 56px 100px;text-align: center;font-size: 16px;font-weight: 600;}
+      .tpwl-footer__copyright {margin-bottom: 12px;}
+      .tpwl-footer__links {display: flex;justify-content: center;gap: 20px;}
+
+      @media (max-width: 1175px) {
+        .tpwl-logo-header {padding: 32px 16px 6px;}
+        .tpwl-logo-header h1 {font-size: 36px;}
+        .tpwl__content {max-width: unset;min-width: unset;}
+        .tpwl-search__wrapper {display: block;}
+        .tpwl-search-header {padding: 24px 16px;position: static;}
+        .tpwl-tickets__wrapper {padding: 0px 16px;}
+        .tpwl-widgets__wrapper {padding: 56px 16px;}
+        .tpwl-widget-weedles {grid-template-columns: 1fr;}
+        .tpwl-footer__wrapper {padding: 56px 16px;}
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="tpwl-logo-header">
+      <div class="tpwl-logo__wrapper">
+        ✈️ Journi Buddy
+      </div>
+      <div class="tpwl-search__wrapper">
+        <div class="tpwl__content">
+          <h1>Vacanta ta incepe aici</h1>
+        </div>
+      </div>
+    </header>
+
+    <header class="tpwl-search-header">
+      <div class="tpwl-search__wrapper">
+        <div class="tpwl__content">
+          <div id="tpwl-search"></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="tpwl-main">
+      <div class="tpwl-tickets__wrapper">
+        <div class="tpwl__content">
+          <div id="tpwl-tickets"></div>
+        </div>
+      </div>
+
+      <div class="tpwl-widgets__wrapper">
+        <div class="tpwl__content">
+          <h3>Destinatii populare</h3>
+          <div id="tpwl-widget-weedles" class="tpwl-widget-weedles">
+            <div class="tpwl-widget-weedle" data-destination="BCN" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="AYT" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="DXB" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="ATH" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="NYC" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="IBZ" is="weedle"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="tpwl-footer__wrapper">
+      <div class="tpwl__content">
+        <div class="tpwl-footer__copyright">Journi Buddy © 2025</div>
+        <div class="tpwl-footer__links">
+          <a href="#" target="_blank">Terms of Service</a>
+          <a href="#" target="_blank">Privacy Policy</a>
+          <a href="#" target="_blank">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        const container = document.getElementById('tpwl-widget-weedles');
+        const weedleElements = container.querySelectorAll('div[is="weedle"]');
+        weedleElements.forEach(element => {
+          if (!window.TPWL_EXTRA) return;
+          const destination = element.getAttribute('data-destination');
+          const scriptElement = document.createElement('script');
+          scriptElement.async = 1;
+          scriptElement.src = `https://tpwidg.com/content?currency=${String(TPWL_EXTRA.currency).toLowerCase()}&trs=${TPWL_EXTRA.trs}&shmarker=${TPWL_EXTRA.marker}&destination=${destination}&target_host=${TPWL_EXTRA.domain}&locale=${TPWL_EXTRA.locale}&limit=6&powered_by=false&promo_id=4044&campaign_id=100`;
+          element.appendChild(scriptElement);
+        });
+      })();
+    </script>
+  </body>
+</html>
